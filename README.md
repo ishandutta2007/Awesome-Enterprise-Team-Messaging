@@ -26,6 +26,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 - [☁️ SaaS / Hosted Enterprise Messaging Platforms](#️-saas--hosted-enterprise-messaging-platforms)
 - [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [📈 Star History](#-star-history)
 - [⚠️ Disclaimer](#️-disclaimer)
 
@@ -153,6 +154,17 @@ The sector is **moderately concentrated at the enterprise suite level**—domina
 1. Fork this repository.
 2. Add or update an entry with factual descriptions, accurate pricing/free-tier details, or GitHub star badges.
 3. Open a Pull Request!
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Team Messaging**! If you found this directory helpful:
+
+- ⭐ **Star** this repository on GitHub to help others discover it.
+- 🍴 **Fork** and contribute new platforms, open-source projects, or pricing updates.
+- 📢 **Share** it with your engineering, SecOps, or IT teams.
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance.
 
 ---
 
