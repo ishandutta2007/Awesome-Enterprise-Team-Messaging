@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Team-Messaging/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Team-Messaging?style=flat-square&logo=github" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Team-Messaging/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Team-Messaging?style=flat-square&logo=github" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Team-Messaging/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Enterprise-Team-Messaging?style=flat-square&logo=github" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -61,90 +61,90 @@ The sector is **moderately concentrated at the enterprise suite level**—domina
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine powering interactive slash commands, approval buttons, incident channel creation, and AI assistant bots inside Mattermost, Rocket.Chat, and Zulip.
 
-- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub_Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   Modern open-source community and internal company discussion forum featuring built-in real-time Discourse Chat channels alongside long-form searchable knowledge threads.
 
-- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub_Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
   Comprehensive open-source enterprise communications platform built with TypeScript offering team channels, End-to-End Encryption (E2EE), Matrix federation, air-gapped deployment, and omnichannel customer support.
 
-- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
   Flagship self-hosted open-source Slack and Microsoft Teams alternative written in Go and React featuring channels, threads, Incident/ChatOps Playbooks, calls, compliance exports, and SSO/LDAP.
 
-- **[ntfy](https://github.com/binwiederhier/ntfy)** [![GitHub stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
+- **[ntfy](https://github.com/binwiederhier/ntfy)** [![GitHub_Stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
   Lightweight, self-hosted open-source push notification server sending instant HTTP pub/sub alerts to desktop and mobile devices when critical chat or incident triggers fire.
 
-- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
+- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub_Stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
   Leading open-source WebRTC video conferencing and team huddle platform integrating seamlessly with Mattermost, Rocket.Chat, Element, and Nextcloud via slash commands.
 
-- **[Huly](https://github.com/hcengineering/platform)** [![GitHub stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
+- **[Huly](https://github.com/hcengineering/platform)** [![GitHub_Stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
   All-in-one open-source enterprise productivity workspace uniting Slack-style real-time team chat, Linear-style project tracking, Notion-like docs, and virtual office audio/video rooms.
 
-- **[Zulip](https://github.com/zulip/zulip)** [![GitHub stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub_Stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
   Unique, open-source team chat platform built on Python/Django combining the immediacy of real-time chat with email-style subject-line threading inside streams—ideal for async distributed engineering teams.
 
-- **[Hubot](https://github.com/hubotio/hubot)** [![GitHub stars](https://img.shields.io/github/stars/hubotio/hubot?style=social&color=white)](https://github.com/hubotio/hubot/stargazers)  
+- **[Hubot](https://github.com/hubotio/hubot)** [![GitHub_Stars](https://img.shields.io/github/stars/hubotio/hubot?style=social&color=white)](https://github.com/hubotio/hubot/stargazers)  
   Popular open-source ChatOps bot framework in Node.js connecting Mattermost, Rocket.Chat, Zulip, and Matrix channels to CI/CD deployments, PagerDuty alerts, and server diagnostics.
 
-- **[Gotify](https://github.com/gotify/server)** [![GitHub stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
+- **[Gotify](https://github.com/gotify/server)** [![GitHub_Stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
   Simple, self-hosted open-source server for sending and receiving real-time push notifications via a REST API and WebSockets.
 
-- **[Element Web](https://github.com/element-hq/element-web)** [![GitHub stars](https://img.shields.io/github/stars/element-hq/element-web?style=social&color=white)](https://github.com/element-hq/element-web/stargazers)  
+- **[Element Web](https://github.com/element-hq/element-web)** [![GitHub_Stars](https://img.shields.io/github/stars/element-hq/element-web?style=social&color=white)](https://github.com/element-hq/element-web/stargazers)  
   Leading open-source decentralized, federated, End-to-End Encrypted (E2EE) Matrix messaging client trusted by governments, defense agencies, and enterprises worldwide.
 
-- **[Tinode](https://github.com/tinode/chat)** [![GitHub stars](https://img.shields.io/github/stars/tinode/chat?style=social&color=white)](https://github.com/tinode/chat/stargazers)  
+- **[Tinode](https://github.com/tinode/chat)** [![GitHub_Stars](https://img.shields.io/github/stars/tinode/chat?style=social&color=white)](https://github.com/tinode/chat/stargazers)  
   High-performance, self-hosted open-source instant messaging server written in Go with native mobile/web SDKs, low memory footprint, and horizontal scalability.
 
-- **[Let's Chat](https://github.com/sdelements/lets-chat)** [![GitHub stars](https://img.shields.io/github/stars/sdelements/lets-chat?style=social&color=white)](https://github.com/sdelements/lets-chat/stargazers)  
+- **[Let's Chat](https://github.com/sdelements/lets-chat)** [![GitHub_Stars](https://img.shields.io/github/stars/sdelements/lets-chat?style=social&color=white)](https://github.com/sdelements/lets-chat/stargazers)  
   Lightweight, self-hosted open-source team chat application built for small-to-midsize engineering teams needing simple rooms, code pasting, and XMPP/webhook notifications.
 
-- **[Mumble](https://github.com/mumble-voip/mumble)** [![GitHub stars](https://img.shields.io/github/stars/mumble-voip/mumble?style=social&color=white)](https://github.com/mumble-voip/mumble/stargazers)  
+- **[Mumble](https://github.com/mumble-voip/mumble)** [![GitHub_Stars](https://img.shields.io/github/stars/mumble-voip/mumble?style=social&color=white)](https://github.com/mumble-voip/mumble/stargazers)  
   Ultra-low-latency, open-source encrypted VoIP and positional audio server ideal for always-on engineering war rooms, incident response bridges, and distributed team huddles.
 
-- **[ejabberd](https://github.com/processone/ejabberd)** [![GitHub stars](https://img.shields.io/github/stars/processone/ejabberd?style=social&color=white)](https://github.com/processone/ejabberd/stargazers)  
+- **[ejabberd](https://github.com/processone/ejabberd)** [![GitHub_Stars](https://img.shields.io/github/stars/processone/ejabberd?style=social&color=white)](https://github.com/processone/ejabberd/stargazers)  
   Battle-tested, high-concurrency open-source XMPP (Jabber) enterprise messaging server written in Erlang supporting OMEMO end-to-end encryption, multi-user chat (MUC), and federation.
 
-- **[Matrix Dendrite](https://github.com/matrix-org/dendrite)** [![GitHub stars](https://img.shields.io/github/stars/matrix-org/dendrite?style=social&color=white)](https://github.com/matrix-org/dendrite/stargazers)  
+- **[Matrix Dendrite](https://github.com/matrix-org/dendrite)** [![GitHub_Stars](https://img.shields.io/github/stars/matrix-org/dendrite?style=social&color=white)](https://github.com/matrix-org/dendrite/stargazers)  
   Second-generation Matrix homeserver written in Go, designed to provide a lightweight, efficient, and scalable alternative to Synapse for federated E2EE team chat.
 
-- **[Matrix Synapse](https://github.com/element-hq/synapse)** [![GitHub stars](https://img.shields.io/github/stars/element-hq/synapse?style=social&color=white)](https://github.com/element-hq/synapse/stargazers)  
+- **[Matrix Synapse](https://github.com/element-hq/synapse)** [![GitHub_Stars](https://img.shields.io/github/stars/element-hq/synapse?style=social&color=white)](https://github.com/element-hq/synapse/stargazers)  
   Reference open-source Matrix homeserver implementation written in Python/Twisted powering federated, E2EE enterprise communication networks.
 
-- **[Revolt / Stoat](https://github.com/revoltchat/backend)** [![GitHub stars](https://img.shields.io/github/stars/revoltchat/backend?style=social&color=white)](https://github.com/revoltchat/backend/stargazers)  
+- **[Revolt / Stoat](https://github.com/revoltchat/backend)** [![GitHub_Stars](https://img.shields.io/github/stars/revoltchat/backend?style=social&color=white)](https://github.com/revoltchat/backend/stargazers)  
   Modern, privacy-first open-source Discord alternative written in Rust and TypeScript featuring real-time voice/text servers, granular role permissions, and bot APIs.
 
-- **[FluffyChat](https://github.com/krille-chan/fluffychat)** [![GitHub stars](https://img.shields.io/github/stars/krille-chan/fluffychat?style=social&color=white)](https://github.com/krille-chan/fluffychat/stargazers)  
+- **[FluffyChat](https://github.com/krille-chan/fluffychat)** [![GitHub_Stars](https://img.shields.io/github/stars/krille-chan/fluffychat?style=social&color=white)](https://github.com/krille-chan/fluffychat/stargazers)  
   Cross-platform, open-source Flutter-based Matrix client offering an intuitive, mobile-first interface with full E2EE support for federated team messaging.
 
-- **[Errbot](https://github.com/errbotio/errbot)** [![GitHub stars](https://img.shields.io/github/stars/errbotio/errbot?style=social&color=white)](https://github.com/errbotio/errbot/stargazers)  
+- **[Errbot](https://github.com/errbotio/errbot)** [![GitHub_Stars](https://img.shields.io/github/stars/errbotio/errbot?style=social&color=white)](https://github.com/errbotio/errbot/stargazers)  
   Extensible Python ChatOps bot framework supporting Slack, Mattermost, XMPP, and Matrix for automating deployments, alerts, and team workflows.
 
-- **[Wire Server](https://github.com/wireapp/wire-server)** [![GitHub stars](https://img.shields.io/github/stars/wireapp/wire-server?style=social&color=white)](https://github.com/wireapp/wire-server/stargazers)  
+- **[Wire Server](https://github.com/wireapp/wire-server)** [![GitHub_Stars](https://img.shields.io/github/stars/wireapp/wire-server?style=social&color=white)](https://github.com/wireapp/wire-server/stargazers)  
   Security-audited open-source enterprise collaboration server providing end-to-end encrypted messaging, voice/video calls, and file sharing using the Messaging Layer Security (MLS) standard.
 
-- **[Nextcloud Talk](https://github.com/nextcloud/spreed)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/spreed?style=social&color=white)](https://github.com/nextcloud/spreed/stargazers)  
+- **[Nextcloud Talk](https://github.com/nextcloud/spreed)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/spreed?style=social&color=white)](https://github.com/nextcloud/spreed/stargazers)  
   Self-hosted open-source team chat, screen sharing, and WebRTC audio/video conferencing suite tightly integrated with Nextcloud Hub files, calendars, and groupware.
 
-- **[mautrix-whatsapp](https://github.com/mautrix/whatsapp)** [![GitHub stars](https://img.shields.io/github/stars/mautrix/whatsapp?style=social&color=white)](https://github.com/mautrix/whatsapp/stargazers)  
+- **[mautrix-whatsapp](https://github.com/mautrix/whatsapp)** [![GitHub_Stars](https://img.shields.io/github/stars/mautrix/whatsapp?style=social&color=white)](https://github.com/mautrix/whatsapp/stargazers)  
   Open-source Matrix-WhatsApp puppeting bridge connecting self-hosted Matrix workspaces seamlessly with WhatsApp channels.
 
-- **[mautrix-telegram](https://github.com/mautrix/telegram)** [![GitHub stars](https://img.shields.io/github/stars/mautrix/telegram?style=social&color=white)](https://github.com/mautrix/telegram/stargazers)  
+- **[mautrix-telegram](https://github.com/mautrix/telegram)** [![GitHub_Stars](https://img.shields.io/github/stars/mautrix/telegram?style=social&color=white)](https://github.com/mautrix/telegram/stargazers)  
   Open-source Matrix-Telegram hybrid puppeting/relaybot bridge enabling unified enterprise chat across Matrix and Telegram.
 
-- **[Delta Chat](https://github.com/deltachat/deltachat-core-rust)** [![GitHub stars](https://img.shields.io/github/stars/deltachat/deltachat-core-rust?style=social&color=white)](https://github.com/deltachat/deltachat-core-rust/stargazers)  
+- **[Delta Chat](https://github.com/deltachat/deltachat-core-rust)** [![GitHub_Stars](https://img.shields.io/github/stars/deltachat/deltachat-core-rust?style=social&color=white)](https://github.com/deltachat/deltachat-core-rust/stargazers)  
   Decentralized, open-source instant messenger built over existing enterprise email servers (IMAP/SMTP) with automatic Autocrypt end-to-end encryption and zero extra server infrastructure.
 
-- **[VoceChat](https://github.com/Privoce/vocechat-server-rust)** [![GitHub stars](https://img.shields.io/github/stars/Privoce/vocechat-server-rust?style=social&color=white)](https://github.com/Privoce/vocechat-server-rust/stargazers)  
+- **[VoceChat](https://github.com/Privoce/vocechat-server-rust)** [![GitHub_Stars](https://img.shields.io/github/stars/Privoce/vocechat-server-rust?style=social&color=white)](https://github.com/Privoce/vocechat-server-rust/stargazers)  
   Lightweight, embeddable open-source team chat server written in Rust, designed for small teams and in-app customer/internal messaging with minimal resource overhead.
 
-- **[Matrix IRC Bridge](https://github.com/matrix-org/matrix-appservice-irc)** [![GitHub stars](https://img.shields.io/github/stars/matrix-org/matrix-appservice-irc?style=social&color=white)](https://github.com/matrix-org/matrix-appservice-irc/stargazers)  
+- **[Matrix IRC Bridge](https://github.com/matrix-org/matrix-appservice-irc)** [![GitHub_Stars](https://img.shields.io/github/stars/matrix-org/matrix-appservice-irc?style=social&color=white)](https://github.com/matrix-org/matrix-appservice-irc/stargazers)  
   Official open-source Matrix-to-IRC application service bridge connecting modern federated Matrix rooms with legacy IRC networks.
 
-- **[Gajim](https://github.com/gajim/gajim)** [![GitHub stars](https://img.shields.io/github/stars/gajim/gajim?style=social&color=white)](https://github.com/gajim/gajim/stargazers)  
+- **[Gajim](https://github.com/gajim/gajim)** [![GitHub_Stars](https://img.shields.io/github/stars/gajim/gajim?style=social&color=white)](https://github.com/gajim/gajim/stargazers)  
   Feature-rich open-source desktop XMPP client providing seamless OMEMO end-to-end encrypted group messaging, file transfers, and encrypted calls.
 
 ---
@@ -152,7 +152,7 @@ The sector is **moderately concentrated at the enterprise suite level**—domina
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry with factual descriptions, accurate pricing/free-tier details, or GitHub star badges.
+2. Add or update an entry with factual descriptions, accurate pricing/free-tier details, or GitHub Stars_Badges.
 3. Open a Pull Request!
 
 ---
@@ -177,3 +177,12 @@ Thank you for exploring **Awesome Enterprise Team Messaging**! If you found this
 ## ⚠️ Disclaimer
 
 All pricing, revenue, valuation, and star-count figures are compiled from public sources and vendor documentation as of December 2026 and are subject to change.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Team-Messaging&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Team-Messaging_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Team-Messaging_growth.svg">
+  </picture>
+</a>
