@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Enterprise Team Messaging Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#111c3a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Ambient Orbs (Background Layer) -->
+  <circle cx="180" cy="80" r="160" fill="url(#glow1)">
+    <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1020" cy="240" r="180" fill="url(#glow2)">
+    <animate attributeName="cx" values="1020;960;1020" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;200;240" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Network / Federation Lines (Background Layer, right side) -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M 880 70 Q 980 120 1080 65">
+      <animate attributeName="stroke-opacity" values="0.15;0.45;0.15" dur="4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 920 245 Q 1020 180 1110 230">
+      <animate attributeName="stroke-opacity" values="0.15;0.45;0.15" dur="5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 880 70 L 920 245" stroke-dasharray="5,5">
+      <animate attributeName="stroke-dashoffset" values="0;20" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 1080 65 L 1110 230" stroke-dasharray="5,5">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="3s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Pulsing Nodes (Background Layer) -->
+  <g>
+    <circle cx="880" cy="70" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="65" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4;7;4" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="245" r="5" fill="#c084fc">
+      <animate attributeName="r" values="4;7;4" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1110" cy="230" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Content: Title, Subtitle, and Feature Pills -->
+  <g>
+    <!-- Accent bar -->
+    <rect x="64" y="64" width="72" height="5" rx="2.5" fill="url(#accentGrad)" />
+
+    <!-- Main Title -->
+    <text x="64" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Enterprise Team Messaging
+    </text>
+
+    <!-- Subtitle -->
+    <text x="64" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms, Self-Hosted Hubs &amp; Federated E2EE Chat
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 206)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="142" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text x="71" y="21" text-anchor="middle" fill="#e0f2fe">Real-Time ChatOps</text>
+
+      <rect x="156" y="0" width="154" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5" />
+      <text x="233" y="21" text-anchor="middle" fill="#e0e7ff">Matrix &amp; XMPP E2EE</text>
+
+      <rect x="324" y="0" width="150" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5" />
+      <text x="399" y="21" text-anchor="middle" fill="#f3e8ff">Self-Hosted Hubs</text>
+
+      <rect x="488" y="0" width="156" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text x="566" y="21" text-anchor="middle" fill="#e0f2fe">SaaS Benchmarks</text>
+    </g>
+  </g>
+</svg>
